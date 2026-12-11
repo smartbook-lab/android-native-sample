@@ -15,7 +15,7 @@ npm install
 
 Requires Node.js 22+ (24 recommended), npm, a Smartbook developer account with separate console 2FA, and two sandbox apps: one for auth and one for SmarteePay. JDK 17+, Android Studio/SDK platform 35, Android SDK platform-tools (adb), and an API 24+ emulator/device. Use the included Gradle wrapper; a system Gradle install is unnecessary.
 
-The SDK source repositories are [sdk-auth](https://github.com/mjaytech/sdk-auth/tree/develop) and [sdk-smarteepay](https://github.com/mjaytech/sdk-smarteepay/tree/develop). Both SDKs are published as version 0.1.1; npm install fetches them directly. The setup guide also documents optional local source testing. No internal Smartbook server checkout is needed.
+The SDK source repositories are [sdk-auth](https://github.com/smartbook-lab/sdk-auth/tree/develop) and [sdk-smarteepay](https://github.com/smartbook-lab/sdk-smarteepay/tree/develop). Both SDKs are published as version 0.1.1; npm install fetches them directly. The setup guide also documents optional local source testing. No internal Smartbook server checkout is needed.
 
 ## Run after configuration
 

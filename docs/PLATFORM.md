@@ -1,5 +1,7 @@
 # Android native / Kotlin setup
 
+Start with [clone-to-run setup](SETUP.md) for installation, app registration and .env values.
+
 Platform Activity, system browser, secure device handoff and Android Keystore storage.
 
 ```sh
